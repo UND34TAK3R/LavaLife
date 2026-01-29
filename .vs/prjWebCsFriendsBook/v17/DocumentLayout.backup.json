@@ -1,0 +1,236 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A08296-15F9-467B-9291-3ED808EC4EF6}|prjWebCsFriendsBook\\prjWebCsFriendsBook.csproj|c:\\users\\undertaker\\onedrive\\2025\\autumn_2025\\web_dev_server\\prjwebcsfriendsbook\\prjwebcsfriendsbook\\registerfriendbook.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7A08296-15F9-467B-9291-3ED808EC4EF6}|prjWebCsFriendsBook\\prjWebCsFriendsBook.csproj|solutionrelative:prjwebcsfriendsbook\\registerfriendbook.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A08296-15F9-467B-9291-3ED808EC4EF6}|prjWebCsFriendsBook\\prjWebCsFriendsBook.csproj|C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjwebcsfriendsbook\\readmessagesfriendbook.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7A08296-15F9-467B-9291-3ED808EC4EF6}|prjWebCsFriendsBook\\prjWebCsFriendsBook.csproj|solutionrelative:prjwebcsfriendsbook\\readmessagesfriendbook.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A08296-15F9-467B-9291-3ED808EC4EF6}|prjWebCsFriendsBook\\prjWebCsFriendsBook.csproj|C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjwebcsfriendsbook\\readmessagesfriendbook.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E7A08296-15F9-467B-9291-3ED808EC4EF6}|prjWebCsFriendsBook\\prjWebCsFriendsBook.csproj|solutionrelative:prjwebcsfriendsbook\\readmessagesfriendbook.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A08296-15F9-467B-9291-3ED808EC4EF6}|prjWebCsFriendsBook\\prjWebCsFriendsBook.csproj|C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjwebcsfriendsbook\\profiledetailsfriendbook.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E7A08296-15F9-467B-9291-3ED808EC4EF6}|prjWebCsFriendsBook\\prjWebCsFriendsBook.csproj|solutionrelative:prjwebcsfriendsbook\\profiledetailsfriendbook.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A08296-15F9-467B-9291-3ED808EC4EF6}|prjWebCsFriendsBook\\prjWebCsFriendsBook.csproj|C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjwebcsfriendsbook\\mailboxfriendbook.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7A08296-15F9-467B-9291-3ED808EC4EF6}|prjWebCsFriendsBook\\prjWebCsFriendsBook.csproj|solutionrelative:prjwebcsfriendsbook\\mailboxfriendbook.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A08296-15F9-467B-9291-3ED808EC4EF6}|prjWebCsFriendsBook\\prjWebCsFriendsBook.csproj|C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjwebcsfriendsbook\\homefriendbook.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7A08296-15F9-467B-9291-3ED808EC4EF6}|prjWebCsFriendsBook\\prjWebCsFriendsBook.csproj|solutionrelative:prjwebcsfriendsbook\\homefriendbook.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A08296-15F9-467B-9291-3ED808EC4EF6}|prjWebCsFriendsBook\\prjWebCsFriendsBook.csproj|C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjwebcsfriendsbook\\deletemessagefriendbook.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7A08296-15F9-467B-9291-3ED808EC4EF6}|prjWebCsFriendsBook\\prjWebCsFriendsBook.csproj|solutionrelative:prjwebcsfriendsbook\\deletemessagefriendbook.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A08296-15F9-467B-9291-3ED808EC4EF6}|prjWebCsFriendsBook\\prjWebCsFriendsBook.csproj|C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjwebcsfriendsbook\\deletemessagefriendbook.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E7A08296-15F9-467B-9291-3ED808EC4EF6}|prjWebCsFriendsBook\\prjWebCsFriendsBook.csproj|solutionrelative:prjwebcsfriendsbook\\deletemessagefriendbook.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A08296-15F9-467B-9291-3ED808EC4EF6}|prjWebCsFriendsBook\\prjWebCsFriendsBook.csproj|C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjwebcsfriendsbook\\composemessagefriendbook.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7A08296-15F9-467B-9291-3ED808EC4EF6}|prjWebCsFriendsBook\\prjWebCsFriendsBook.csproj|solutionrelative:prjwebcsfriendsbook\\composemessagefriendbook.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A08296-15F9-467B-9291-3ED808EC4EF6}|prjWebCsFriendsBook\\prjWebCsFriendsBook.csproj|C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjwebcsfriendsbook\\composemessagefriendbook.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7A08296-15F9-467B-9291-3ED808EC4EF6}|prjWebCsFriendsBook\\prjWebCsFriendsBook.csproj|solutionrelative:prjwebcsfriendsbook\\composemessagefriendbook.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A08296-15F9-467B-9291-3ED808EC4EF6}|prjWebCsFriendsBook\\prjWebCsFriendsBook.csproj|C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjwebcsfriendsbook\\composemessagefriendbook.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E7A08296-15F9-467B-9291-3ED808EC4EF6}|prjWebCsFriendsBook\\prjWebCsFriendsBook.csproj|solutionrelative:prjwebcsfriendsbook\\composemessagefriendbook.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_UNDERTAKER_ONEDRIVE_2025_AUTUMN_2025_WEB_DEV_SERVER_PRJWEBCSFRIENDSBOOK_PRJWEBCSFRIENDSBOOK_APP_DATA_FRIENDBOOKDB.MDF/True/SqlTable/dbo.Messages.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A08296-15F9-467B-9291-3ED808EC4EF6}|prjWebCsFriendsBook\\prjWebCsFriendsBook.csproj|C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjwebcsfriendsbook\\registerfriendbook.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E7A08296-15F9-467B-9291-3ED808EC4EF6}|prjWebCsFriendsBook\\prjWebCsFriendsBook.csproj|solutionrelative:prjwebcsfriendsbook\\registerfriendbook.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{f5cd1b51-c771-5648-966f-646d419b1e7c}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReadMessagesFriendbook.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjWebCsFriendsBook\\ReadMessagesFriendbook.aspx.cs",
+              "RelativeDocumentMoniker": "prjWebCsFriendsBook\\ReadMessagesFriendbook.aspx.cs",
+              "ToolTip": "C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjWebCsFriendsBook\\ReadMessagesFriendbook.aspx.cs",
+              "RelativeToolTip": "prjWebCsFriendsBook\\ReadMessagesFriendbook.aspx.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAA5wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T17:56:45.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReadMessagesFriendbook.aspx",
+              "DocumentMoniker": "C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjWebCsFriendsBook\\ReadMessagesFriendbook.aspx",
+              "RelativeDocumentMoniker": "prjWebCsFriendsBook\\ReadMessagesFriendbook.aspx",
+              "ToolTip": "C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjWebCsFriendsBook\\ReadMessagesFriendbook.aspx",
+              "RelativeToolTip": "prjWebCsFriendsBook\\ReadMessagesFriendbook.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-14T17:56:30.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "profileDetailsFriendBook.aspx",
+              "DocumentMoniker": "C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjWebCsFriendsBook\\profileDetailsFriendBook.aspx",
+              "RelativeDocumentMoniker": "prjWebCsFriendsBook\\profileDetailsFriendBook.aspx",
+              "ToolTip": "C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjWebCsFriendsBook\\profileDetailsFriendBook.aspx",
+              "RelativeToolTip": "prjWebCsFriendsBook\\profileDetailsFriendBook.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-14T17:56:12.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "mailboxFriendbook.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjWebCsFriendsBook\\mailboxFriendbook.aspx.cs",
+              "RelativeDocumentMoniker": "prjWebCsFriendsBook\\mailboxFriendbook.aspx.cs",
+              "ToolTip": "C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjWebCsFriendsBook\\mailboxFriendbook.aspx.cs",
+              "RelativeToolTip": "prjWebCsFriendsBook\\mailboxFriendbook.aspx.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T17:56:01.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "homeFriendbook.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjWebCsFriendsBook\\homeFriendbook.aspx.cs",
+              "RelativeDocumentMoniker": "prjWebCsFriendsBook\\homeFriendbook.aspx.cs",
+              "ToolTip": "C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjWebCsFriendsBook\\homeFriendbook.aspx.cs",
+              "RelativeToolTip": "prjWebCsFriendsBook\\homeFriendbook.aspx.cs",
+              "ViewState": "AgIAAB8BAAAAAAAAAAAAAFwAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T17:49:42.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "registerFriendbook.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjWebCsFriendsBook\\registerFriendbook.aspx.cs",
+              "RelativeDocumentMoniker": "prjWebCsFriendsBook\\registerFriendbook.aspx.cs",
+              "ToolTip": "C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjWebCsFriendsBook\\registerFriendbook.aspx.cs",
+              "RelativeToolTip": "prjWebCsFriendsBook\\registerFriendbook.aspx.cs",
+              "ViewState": "AgIAAIMBAAAAAAAAAAAQwFIBAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T17:00:40.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "deleteMessageFriendbook.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjWebCsFriendsBook\\deleteMessageFriendbook.aspx.cs",
+              "RelativeDocumentMoniker": "prjWebCsFriendsBook\\deleteMessageFriendbook.aspx.cs",
+              "ToolTip": "C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjWebCsFriendsBook\\deleteMessageFriendbook.aspx.cs",
+              "RelativeToolTip": "prjWebCsFriendsBook\\deleteMessageFriendbook.aspx.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T17:49:37.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "deleteMessageFriendbook.aspx",
+              "DocumentMoniker": "C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjWebCsFriendsBook\\deleteMessageFriendbook.aspx",
+              "RelativeDocumentMoniker": "prjWebCsFriendsBook\\deleteMessageFriendbook.aspx",
+              "ToolTip": "C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjWebCsFriendsBook\\deleteMessageFriendbook.aspx",
+              "RelativeToolTip": "prjWebCsFriendsBook\\deleteMessageFriendbook.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-14T17:49:34.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "composeMessageFriendbook.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjWebCsFriendsBook\\composeMessageFriendbook.aspx.designer.cs",
+              "RelativeDocumentMoniker": "prjWebCsFriendsBook\\composeMessageFriendbook.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjWebCsFriendsBook\\composeMessageFriendbook.aspx.designer.cs",
+              "RelativeToolTip": "prjWebCsFriendsBook\\composeMessageFriendbook.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T17:49:31.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "composeMessageFriendbook.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjWebCsFriendsBook\\composeMessageFriendbook.aspx.cs",
+              "RelativeDocumentMoniker": "prjWebCsFriendsBook\\composeMessageFriendbook.aspx.cs",
+              "ToolTip": "C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjWebCsFriendsBook\\composeMessageFriendbook.aspx.cs",
+              "RelativeToolTip": "prjWebCsFriendsBook\\composeMessageFriendbook.aspx.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAIwEIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T17:48:56.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "composeMessageFriendbook.aspx",
+              "DocumentMoniker": "C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjWebCsFriendsBook\\composeMessageFriendbook.aspx",
+              "RelativeDocumentMoniker": "prjWebCsFriendsBook\\composeMessageFriendbook.aspx",
+              "ToolTip": "C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjWebCsFriendsBook\\composeMessageFriendbook.aspx",
+              "RelativeToolTip": "prjWebCsFriendsBook\\composeMessageFriendbook.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-14T17:48:50.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "dbo.Messages.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_UNDERTAKER_ONEDRIVE_2025_AUTUMN_2025_WEB_DEV_SERVER_PRJWEBCSFRIENDSBOOK_PRJWEBCSFRIENDSBOOK_APP_DATA_FRIENDBOOKDB.MDF/True/SqlTable/dbo.Messages.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_UNDERTAKER_ONEDRIVE_2025_AUTUMN_2025_WEB_DEV_SERVER_PRJWEBCSFRIENDSBOOK_PRJWEBCSFRIENDSBOOK_APP_DATA_FRIENDBOOKDB.MDF/True/SqlTable/dbo.Messages.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-14T17:47:42.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "registerFriendbook.aspx",
+              "DocumentMoniker": "C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjWebCsFriendsBook\\registerFriendbook.aspx",
+              "RelativeDocumentMoniker": "prjWebCsFriendsBook\\registerFriendbook.aspx",
+              "ToolTip": "C:\\Users\\UnderTaker\\OneDrive\\2025\\AUTUMN_2025\\WEB_DEV_SERVER\\prjWebCsFriendsBook\\prjWebCsFriendsBook\\registerFriendbook.aspx",
+              "RelativeToolTip": "prjWebCsFriendsBook\\registerFriendbook.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-14T16:40:18.737Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
